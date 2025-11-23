@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wellness App Home</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="stylesheet" href="home.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Outfit:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <img src="logo.svg" alt="Wellness App Logo" height="60" />
+            </div>
+            <div class="dropdown">
+                <button class="dropbtn">Wellness Categories &#9662;</button>
+                <div class="dropdown-content">
+                    <a href="https://www.healthline.com/nutrition" target="_blank">Nutrition</a>
+                    <a href="https://www.bodybuilding.com/content/workouts.html" target="_blank">Fitness</a>
+                    <a href="https://www.psychologytoday.com/us" target="_blank">Mental Health</a>
+                    <a href="https://www.sleepfoundation.org/" target="_blank">Sleep</a>
+                </div>
+            </div>
+            <nav>
+                <a href="home.html">Home</a>
+                <a href="register.html">Register</a>
+                <a href="login.html">Login</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Start Your Wellness Journey</h1>
+                <p>A smarter way to track your health, habits, and happiness.</p>
+                <button class="cta-btn" onclick="window.location.href='register.html'">Sign Up Now</button>
+            </div>
+        </section>
+
+        <section class="carousel-articles">
+            <h3>Recent Articles</h3>
+            <div class="article-slideshow">
+                <button class="carousel-btn article-prev">&#60;</button>
+
+                <div class="article-slide active">
+                    <img src="avatar_jane.png" alt="Jane Doe" class="article-author-img" />
+                    <div class="article-content">
+                        <strong>5 Easy Morning Habits</strong>
+                        <p>Jane Doe — Learn five quick habits to boost your mood and energy each morning.</p>
+                        <a href="https://zenhabits.net/morning-routine/" target="_blank" class="article-link">Read More
+                            →</a>
+                    </div>
+                </div>
+
+                <div class="article-slide">
+                    <img src="avatar_sam.png" alt="Sam Patel" class="article-author-img" />
+                    <div class="article-content">
+                        <strong>Nutrition Basics for Beginners</strong>
+                        <p>Sam Patel — Build a balanced diet without stress. Eating healthy made easy!</p>
+                        <a href="https://www.eatright.org/food/nutrition-basics" target="_blank"
+                            class="article-link">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="article-slide">
+                    <img src="avatar_lisa.png" alt="Lisa Wong" class="article-author-img" />
+                    <div class="article-content">
+                        <strong>Simple At-Home Workouts</strong>
+                        <p>Lisa Wong — No gym? No problem. Try these simple routines to stay active.</p>
+                        <a href="https://www.acefitness.org/resources/everyone/exercise-library/" target="_blank"
+                            class="article-link">Read More →</a>
+                    </div>
+                </div>
+
+                <button class="carousel-btn article-next">&#62;</button>
+            </div>
+        </section>
+
+        <section class="info">
+            <h2>Your Personal Dashboard</h2>
+            <p>
+                Instantly view your progress, log new activities, and set goals to build a healthier lifestyle.
+            </p>
+            <p>
+                <a href="register.html" class="hover-link">Create your free account now</a> and gain access to all
+                features!
+            </p>
+        </section>
+
+        <section class="card-group">
+            <div class="card">
+                <h3>Track Daily Nutrition</h3>
+                <p>Log meals, monitor calories, and discover new healthy recipes tailored for you.</p>
+            </div>
+            <div class="card">
+                <h3>Stay Mentally Fit</h3>
+                <p>Guided meditations, journaling tools, and mood tracking keep your mind at its best.</p>
+            </div>
+            <div class="card">
+                <h3>Optimize Your Sleep</h3>
+                <p>Analyze sleep habits and get tips to improve your nightly rest and recovery.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            Contact: 1400 John F Kennedy Blvd, Philadelphia, PA 19107
+        </div>
+        <div class="footer-connect">
+            Connect:
+            <a href="#"><img src="instagram.svg" alt="Instagram" height="20" /></a>
+            <a href="#"><img src="twitter.svg" alt="Twitter" height="20" /></a>
+            <a href="#"><img src="facebook.svg" alt="Facebook" height="20" /></a>
+        </div>
+        <div class="footer-copy">
+            &copy; 2025 Wellness App
+        </div>
+    </footer>
+    <script src="home.js"></script>
+</body>
+
+</html>

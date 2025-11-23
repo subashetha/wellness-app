@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Wellness - Register</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="stylesheet" href="register.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="logo.svg" alt="Wellness App Logo" height="45" />
+            </div>
+            <nav>
+                <a href="home.html">Home</a>
+                <a href="register.html">Register</a>
+                <a href="login.html">Login</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section class="register-section">
+                <h1>Register as an Employee</h1>
+                <form id="registerForm" autocomplete="off">
+                    <label for="firstName">First Name</label>
+                    <input type="text" id="firstName" name="firstName" required placeholder="First Name" />
+
+                    <label for="lastName">Last Name</label>
+                    <input type="text" id="lastName" name="lastName" required placeholder="Last Name" />
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Email Address" />
+
+                    <label for="department">Department</label>
+                    <input type="text" id="department" name="department" required placeholder="Department" />
+
+                    <label for="contactNo">Contact No</label>
+                    <input type="text" id="contactNo" name="contactNo" required placeholder="Contact Number" />
+
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" required placeholder="Enter username..." />
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Enter password..." />
+
+                    <button type="submit" class="form-btn">Create Account</button>
+                    <p class="form-link">
+                        Already have an account? <a href="login.html">Login here</a>
+                    </p>
+                    <div id="registerMessage"></div>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <div class="footer-copy">&copy; 2025 Wellness App</div>
+        </footer>
+    </div>
+    <script src="register.js"></script>
+</body>
+
+</html>

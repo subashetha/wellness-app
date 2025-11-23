@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Wellness App</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="logo.svg" alt="Wellness App Logo">
+            </div>
+            <nav>
+                <a href="home.html">Home</a>
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="wellnesslog.html">Wellness Log</a>
+                <a href="profile.html">Profile</a>
+                <a href="#" id="logoutBtn">Logout</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="dashboard-section">
+                <h1 id="welcomeMsg">Welcome, Employee</h1>
+
+                <div class="summary-group">
+                    <div class="summary-card">
+                        <h3>Nutrition</h3>
+                        <p id="nutritionSummary">Loading...</p>
+                        <button id="logMealBtn" class="action-btn">Log Meal</button>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Fitness</h3>
+                        <p id="fitnessSummary">Loading...</p>
+                        <button id="logWorkoutBtn" class="action-btn">Log Workout</button>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Mental Health</h3>
+                        <p id="mentalSummary">Loading...</p>
+                        <button id="logMoodBtn" class="action-btn">Log Mood</button>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Sleep</h3>
+                        <p id="sleepSummary">Loading...</p>
+                        <button id="logSleepBtn" class="action-btn">Log Sleep</button>
+                    </div>
+                </div>
+
+                <div class="recent-articles">
+                    <h2>Recent Wellness Articles</h2>
+                    <div class="article-list">
+                        <div class="article">
+                            <img src="avatar_jane.svg" alt="Author" class="article-author-img">
+                            <div>
+                                <strong>5 Tips for Better Sleep</strong>
+                                <span>By Jane Doe</span>
+                            </div>
+                        </div>
+                        <div class="article">
+                            <img src="avatar_sam.svg" alt="Author" class="article-author-img">
+                            <div>
+                                <strong>Hydration Habits</strong>
+                                <span>By Sam Smith</span>
+                            </div>
+                        </div>
+                        <div class="article">
+                            <img src="avatar_lisa.svg" alt="Author" class="article-author-img">
+                            <div>
+                                <strong>Mindfulness at Work</strong>
+                                <span>By Lisa Ray</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Modals -->
+            <!-- Nutrition / Log Meal Modal -->
+            <div class="modal" id="logMealModal">
+                <div class="modal-content">
+                    <span class="close" id="closeMealModal">&times;</span>
+                    <h3>Log a Meal</h3>
+                    <form id="mealForm">
+                        <label for="meal">Meal Name:</label>
+                        <input type="text" id="meal" name="meal" required placeholder="e.g. Salad Bowl" />
+                        <label for="calories">Calories:</label>
+                        <input type="number" id="calories" name="calories" required placeholder="e.g. 350" />
+                        <button type="submit" class="action-btn">Save Meal</button>
+                    </form>
+                    <div id="mealMessage"></div>
+                </div>
+            </div>
+            <!-- Fitness / Log Workout Modal -->
+            <div class="modal" id="logWorkoutModal">
+                <div class="modal-content">
+                    <span class="close" id="closeWorkoutModal">&times;</span>
+                    <h3>Log a Workout</h3>
+                    <form id="workoutForm">
+                        <label for="type">Workout Type:</label>
+                        <input type="text" id="type" name="type" required placeholder="e.g. Running" />
+                        <label for="duration">Duration (min):</label>
+                        <input type="number" id="duration" name="duration" required placeholder="e.g. 30" />
+                        <button type="submit" class="action-btn">Save Workout</button>
+                    </form>
+                    <div id="workoutMessage"></div>
+                </div>
+            </div>
+            <!-- Mental Health / Add Mood Modal -->
+            <div class="modal" id="logMoodModal">
+                <div class="modal-content">
+                    <span class="close" id="closeMoodModal">&times;</span>
+                    <h3>Add Mood</h3>
+                    <form id="moodForm">
+                        <label for="mood">Mood:</label>
+                        <input type="text" id="mood" name="mood" required placeholder="e.g. Happy" />
+                        <button type="submit" class="action-btn">Save Mood</button>
+                    </form>
+                    <div id="moodMessage"></div>
+                </div>
+            </div>
+            <!-- Sleep / Log Sleep Modal -->
+            <div class="modal" id="logSleepModal">
+                <div class="modal-content">
+                    <span class="close" id="closeSleepModal">&times;</span>
+                    <h3>Log Sleep</h3>
+                    <form id="sleepForm">
+                        <label for="hours">Hours Slept:</label>
+                        <input type="number" id="hours" name="hours" required placeholder="e.g. 7" />
+                        <button type="submit" class="action-btn">Save Sleep</button>
+                    </form>
+                    <div id="sleepMessage"></div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div class="footer-copy">&copy; 2025 Wellness App</div>
+        </footer>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+
+</html>
